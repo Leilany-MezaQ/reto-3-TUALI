@@ -1,0 +1,33 @@
+{
+  "entities": {
+    "producto": {
+      "p_coca2l": ["coca 2 litros", "coca grande", "coca sin azucar"],
+      "p_coca600": ["coca 600", "coca chica", "coca de vidrio"],
+      "p_fanta": ["fanta", "naranja"],
+      "p_sprite": ["sprite", "la verde"],
+      "p_ciel": ["agua", "ciel", "agua chica"],
+      "p_topo": ["topo chico", "agua mineral"],
+      "p_pwrade": ["powerade", "suero", "bebida deportiva"],
+      "p_valle": ["del valle", "jugo", "durazno"],
+      "p_fuze": ["fuze tea", "te"],
+      "p_monster": ["monster", "energetica", "energizante"]
+    },
+    "cantidad": { "tipo": "numero", "ejemplos": ["dos", "tres", "cinco", "una docena", "12", "media"] },
+    "pantalla": {
+      "home": ["inicio", "principal"],
+      "catalog": ["productos", "catalogo"],
+      "orders": ["pedidos", "mis pedidos"],
+      "cart": ["carrito"],
+      "gana": ["puntos", "recompensas", "gana con tuali"],
+      "menu": ["cuenta", "menu", "ajustes"],
+      "support": ["soporte", "ayuda"]
+    }
+  },
+  "intents": [
+    "agregar_carrito", "vaciar_carrito", "ver_carrito", "confirmar_pedido",
+    "repetir_pedido", "pedido_sugerido", "estado_pedido", "recomendacion",
+    "promociones", "cupones", "inventario_riesgo", "puntos", "retos", "canjear",
+    "definir_meta", "ver_meta", "reporte", "navegar", "buscar", "riesgo_abandono",
+    "soporte", "saludo", "despedida", "ayuda"
+  ]
+}
